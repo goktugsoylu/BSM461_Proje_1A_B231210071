@@ -25,7 +25,7 @@
 - [x] Raporun son sayfasına bildirilen katkılar ve ilgili kanıt yolları yazıldı.
 - [ ] Üç üye katkı satırını doğruladı, imzaladı ve tarih ekledi. Önceki aşamalarda kullanılan YZ araçları, iş, kapsam ve kontrol sonucu varsa Z12’ye eklendi.
 - [ ] Kodu en az yazan üye boş klasöre temiz klon aldı ve yalnız README’yi izledi. Adı [____], tarih [____], sistem ve Docker sürümü [____], sınanan commit [____], sonuç [____], log/ekran görüntüsü [____].
-- [ ] Temiz koşuda ortam, toplu üretim, Z2/Z3/Z4, Z5 özetleri, Delta, MongoDB, Elasticsearch ve iki akış sorgusu kontrol edildi. Kullanılan tarih uyarlaması ve farklı ölçüm varsa açıkça yazıldı.
+- [x] Boş klonda ortam, toplu üretim, Z2/Z3/Z4, Z5 özetleri, Delta, MongoDB, Elasticsearch ve iki akış sorgusu kontrol edildi. [Koşu kanıtı](../kanit/temiz-kurulum/SONUC.md). Kullanılan tarih uyarlaması ve farklı ölçüm varsa açıkça yazıldı.
 - [ ] Kafka konusunun bölüm/RF çıktısı, akış logları ve varsa yeni deney kanıtı `kanit/` altında kaydedildi. Eski kayıtlarla yeni çalışma koşusu karıştırılmadı. Ham ve büyük veri dosyaları GitHub’a eklenmedi.
 - [ ] Canlı demo ve kısa yedek ekran kaydı hazır. Her üye bir bölüm anlatacak ve diğer bölümlerdeki tercihleri açıklayabilecek.
 - [ ] Açık GitHub deposu adı `BSM461_Proje_1A_B231210071` ve görünürlüğü doğrulandı. Paylaşılan ekran görüntülerinde kişisel dizin adları veya başka kişisel bilgiler varsa yayımlanacak kopyalar ekipçe gözden geçirildi.

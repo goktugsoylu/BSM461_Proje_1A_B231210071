@@ -1,0 +1,19 @@
+Temiz klon 445238704176dfa7867b03e885ce1f3e69df8b47
+Docker Compose version v2.40.3
+Docker Engine 28.5.2
+Başarılı compose-acilis
+Başarılı ortam-listesi
+Başarılı ortam-dogrulama
+Başarılı spark-dogrulama
+Başarılı senaryo
+Başarılı toplu-uretici
+Başarılı depolama-olcum
+Başarılı toplu-is
+Başarılı delta
+Başarılı mongo
+Başarılı arama
+Başarılı kafka-konu
+Başarılı kafka-konu-dogrulama
+Başarılı akis-uretici
+Başarılı iki akış sorgusu
+TEMIZ_COMPOSE_DOGRULANDI

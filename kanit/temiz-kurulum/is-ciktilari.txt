@@ -1,0 +1,28 @@
+toplu-uretici
+✓ toplam 2.000.000 satır S3'e yazıldı (içinde 4.007 tekrar) · grup B231210071
+
+depolama-olcum
+tekrar_eden_haber_id                 4,841     0.242
+null_veya_bos_haber_id                 838     0.042
+Temiz tablo  : 1,991,971 kayit | 14 dosya | 63.94 MB (zstd) -> s3a://islenmis/haber_temiz/
+Karantina    : 3,188 kayit -> s3a://islenmis/haber_karantina/
+
+delta
+1) Ham veri temizleniyor ve Delta Surum 0 olarak yaziliyor...
+   Surum 0 yazildi: 1,991,971 satir (15.96 s)
+2) Ikinci yazma (Surum 1: yeni gun verisi ekleme) yapiliyor...
+   Surum 1 yazildi: 1,992,971 satir (1.21 s)
+=== Z7 DELTA LAKE: SURUMLER VE ZAMAN YOLCULUGU ===
+Surum 0 (overwrite) : 1,991,971 satir | 15.96 s
+Surum 1 (append +1000 yeni gun) : 1,992,971 satir | 1.21 s
+--- ZAMAN YOLCULUGU (versionAsOf) ---
+
+kafka-konu-dogrulama
+Topic: haberler	TopicId: KZcXcunOQQm1JMit8z_SFQ	PartitionCount: 6	ReplicationFactor: 1	Configs:
+
+akis-konsol
+|pencere_baslangic|pencere_bitis|kategori|haber_sayisi|aktif_kaynak|
+|pencere_baslangic|pencere_bitis|kaynak|kategori|haber_sayisi|
+|pencere_baslangic  |pencere_bitis      |kaynak        |kategori|haber_sayisi|
+|pencere_baslangic  |pencere_bitis      |kategori |haber_sayisi|aktif_kaynak|
+|pencere_baslangic  |pencere_bitis      |kaynak        |kategori |haber_sayisi|

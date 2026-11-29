@@ -2,7 +2,7 @@
 
 Grup **B231210071** · Şube **1A** (SABIS’te doğrulayın) · Sakarya Üniversitesi. Bu depo Türkçe sentetik haberleri toplu işler, Kafka üzerinden canlı pencereler üretir ve MongoDB ile Elasticsearch sorgularını karşılaştırır.
 
-Bitiriş dosyaları [mimari ve garanti tablosu](teslim/MIMARI.md), [Z10 ve Z11 bulguları](teslim/BITIRIS.md), [teslim kontrolü](teslim/TESLIM-KONTROLU.md) ve [başlangıç kiti README arşivi](teslim/README-baslangic-kiti.md). Önceki ölçümler `kanit/` klasöründedir. Aşağıdaki komutlar mevcut dosyalar ve seçeneklerle eşleştirildi. Temiz kurulum sonucu ekipçe doldurulacaktır.
+Bitiriş dosyaları [mimari ve garanti tablosu](teslim/MIMARI.md), [Z10 ve Z11 bulguları](teslim/BITIRIS.md), [teslim kontrolü](teslim/TESLIM-KONTROLU.md) ve [başlangıç kiti README arşivi](teslim/README-baslangic-kiti.md). Önceki ölçümler `kanit/` klasöründedir. Aşağıdaki komutlar mevcut dosyalar ve seçeneklerle eşleştirildi. Temiz klonla yapılan Compose kontrolü ve kapsamı [doğrulama kanıtında](kanit/temiz-kurulum/SONUC.md).
 
 ## Gereksinimler ve çalışma alanı
 
