@@ -1,0 +1,7 @@
+cikti,kosul,sorgu,olaydan_ciktiya_s,gonderimden_ciktiya_s,600_s_kosulu
+Konsol update,Zamanında,s1_kategori,6.274,6.274,True
+Konsol update,Zamanında,s2_kaynak,6.423,6.423,True
+Konsol update,9 dk geç,s1_kategori,546.273,6.273,True
+Konsol update,9 dk geç,s2_kaynak,546.424,6.424,True
+Yerel Parquet append,9 dk geç,s1_kategori,659.894,119.894,False
+Yerel Parquet append,9 dk geç,s2_kaynak,659.404,119.404,False

@@ -1,0 +1,6 @@
+
+=== Z8 WATERMARK VE GEC VERI DENEYI (gec_05_10dk_ek | gec_orani=%5 | wm=10 minutes) ===
+  Kafka'dan okunan toplam olay : 3,005
+  Watermark nedeniyle atilan   : 0 (%0.0)
+  Tekrar/kirli elenen (dedup)  : 5
+  Akis sayimina giren benzersiz: 3,000

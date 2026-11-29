@@ -1,0 +1,70 @@
+{
+  "environment": "Ubuntu WSL2, Kafka 4.0.0, Spark 3.5.3 local[4], connector 3.5.3, Python 3.12",
+  "method": "Unchanged source files; local Kafka address, isolated topic name and evidence path via harness",
+  "source_sha256": {
+    "is/akis_deney.py": "b012e4cd7f918076c4fc18b75f5c69a12e57b5c8e596a92c082c63e8964cf4bf",
+    "araclar/uretici.py": "b21dce05dd41a4761c35cc3b58df8927f7b963f293415e3c2dafe2b934c32424"
+  },
+  "runs": [
+    {
+      "reference_minutes": 10,
+      "producer_start_utc": "2026-11-29T17:54:13.258443+00:00",
+      "producer_end_utc": "2026-11-29T17:55:14.485096+00:00",
+      "nominal_events": 3000,
+      "nominal_late_fraction": 0.05,
+      "topic": "haberler-wm10",
+      "kafka_partition_end_offsets": {
+        "0": 0,
+        "1": 1645,
+        "2": 594,
+        "3": 570,
+        "4": 0,
+        "5": 196
+      },
+      "watermark_rows_dropped_by_operator": {
+        "stateStoreSave": 0,
+        "dedupe": 0
+      },
+      "watermark_loss_pct": 0.0,
+      "alert_latency_measured": false,
+      "kafka_girdi_olay": 3005,
+      "watermark_atilan": 0,
+      "sayima_giren": 3000,
+      "script_summary": {
+        "kafka_girdi_olay": 3005,
+        "watermark_atilan": 0,
+        "sayima_giren": 3000
+      }
+    },
+    {
+      "reference_minutes": 2,
+      "producer_start_utc": "2026-11-29T17:56:06.216641+00:00",
+      "producer_end_utc": "2026-11-29T17:57:07.201891+00:00",
+      "nominal_events": 3000,
+      "nominal_late_fraction": 0.05,
+      "topic": "haberler-wm2",
+      "kafka_partition_end_offsets": {
+        "0": 0,
+        "1": 1645,
+        "2": 594,
+        "3": 570,
+        "4": 0,
+        "5": 196
+      },
+      "watermark_rows_dropped_by_operator": {
+        "stateStoreSave": 0,
+        "dedupe": 102
+      },
+      "watermark_loss_pct": 3.3943,
+      "alert_latency_measured": false,
+      "kafka_girdi_olay": 3005,
+      "watermark_atilan": 102,
+      "sayima_giren": 2898,
+      "script_summary": {
+        "kafka_girdi_olay": 3005,
+        "watermark_atilan": 102,
+        "sayima_giren": 2898
+      }
+    }
+  ]
+}

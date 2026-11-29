@@ -1,0 +1,76 @@
+{
+  "project_source_sha256": "154ebfc64aae7659f5765c9ad8817c3819c3a4919b32c6cba8f47374ae626d13",
+  "environment": "Ubuntu WSL2; Kafka 4.0.0, Spark 3.5.3 local[6]; local Parquet path",
+  "watermark_minutes": 10,
+  "nominal_alert_budget_sec": 600,
+  "late_event_delay_sec": 540,
+  "engine_output_only": true,
+  "sent_probes": 24,
+  "event_timestamps": {
+    "latency_live": "2026-11-29T18:10:35.925086+00:00",
+    "latency_late": "2026-11-29T18:01:35.925086+00:00"
+  },
+  "kafka_send_start_utc": "2026-11-29T18:10:35.925086+00:00",
+  "console": {
+    "latency_late/s1_kategori": {
+      "observed_utc": "2026-11-29T18:10:42.198374+00:00",
+      "window_start_utc": "2026-11-29 18:01:00",
+      "window_end_utc": "2026-11-29 18:02:00",
+      "raw_row": "|2026-11-29 18:01:00|2026-11-29 18:02:00|latency_late|12          |1           |",
+      "event_to_result_sec": 546.273,
+      "send_to_result_sec": 6.273
+    },
+    "latency_live/s1_kategori": {
+      "observed_utc": "2026-11-29T18:10:42.198819+00:00",
+      "window_start_utc": "2026-11-29 18:10:00",
+      "window_end_utc": "2026-11-29 18:11:00",
+      "raw_row": "|2026-11-29 18:10:00|2026-11-29 18:11:00|latency_live|12          |1           |",
+      "event_to_result_sec": 6.274,
+      "send_to_result_sec": 6.274
+    },
+    "latency_live/s2_kaynak": {
+      "observed_utc": "2026-11-29T18:10:42.347822+00:00",
+      "window_start_utc": "2026-11-29 18:10:00",
+      "window_end_utc": "2026-11-29 18:15:00",
+      "raw_row": "|2026-11-29 18:10:00|2026-11-29 18:15:00|latency-source|latency_live|12          |",
+      "event_to_result_sec": 6.423,
+      "send_to_result_sec": 6.423
+    },
+    "latency_late/s2_kaynak": {
+      "observed_utc": "2026-11-29T18:10:42.348747+00:00",
+      "window_start_utc": "2026-11-29 18:00:00",
+      "window_end_utc": "2026-11-29 18:05:00",
+      "raw_row": "|2026-11-29 18:00:00|2026-11-29 18:05:00|latency-source|latency_late|12          |",
+      "event_to_result_sec": 546.424,
+      "send_to_result_sec": 6.424
+    }
+  },
+  "final_late_windows": {
+    "s2_kaynak": {
+      "observed_utc": "2026-11-29T18:12:35.329412+00:00",
+      "spark_commit_batch": 9,
+      "event_to_result_sec": 659.404,
+      "send_to_result_sec": 119.404,
+      "confirmed_row": {
+        "pencere_baslangic": "2026-11-29T17:57:00.000Z",
+        "pencere_bitis": "2026-11-29T18:02:00.000Z",
+        "kaynak": "latency-source",
+        "kategori": "latency_late",
+        "haber_sayisi": 12
+      }
+    },
+    "s1_kategori": {
+      "observed_utc": "2026-11-29T18:12:35.819455+00:00",
+      "spark_commit_batch": 9,
+      "event_to_result_sec": 659.894,
+      "send_to_result_sec": 119.894,
+      "confirmed_row": {
+        "pencere_baslangic": "2026-11-29T18:01:00.000Z",
+        "pencere_bitis": "2026-11-29T18:02:00.000Z",
+        "kategori": "latency_late",
+        "haber_sayisi": 12,
+        "aktif_kaynak": 1
+      }
+    }
+  }
+}

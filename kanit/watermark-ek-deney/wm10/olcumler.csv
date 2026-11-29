@@ -1,0 +1,4 @@
+asama,bilesen,deney,metrik,deger,birim,notlar
+Asama5_Akis,Z8,watermark_gec_05_10dk_ek,kafka_girdi_olay,3005,olay,"gec_orani=%5, wm=10 minutes"
+Asama5_Akis,Z8,watermark_gec_05_10dk_ek,watermark_atilan,0,olay,kayip=%0.0
+Asama5_Akis,Z8,watermark_gec_05_10dk_ek,sayima_giren,3000,olay,tekrar_ve_kirli_elenen=5
